@@ -20,13 +20,19 @@ nav.pager{display:grid;grid-template-columns:1fr auto 1fr;gap:.5rem;margin:1rem 
 .pager small{display:block;color:var(--mut)}
 .pager .all{align-self:stretch;display:flex;align-items:center}
 .pager .next{text-align:right}
-.pager a:hover,.jump a:hover,.toc a:hover,.choices a:hover{border-color:var(--head);background:var(--tint)}
+.pager a:hover,.jump a:hover,.toc a:hover,.choices .cur{display:flex;gap:.9rem;align-items:flex-start;border:1px solid var(--rule);border-top:4px solid var(--acc);border-radius:10px;padding:1.1rem 1.2rem;font-family:Calibri,"Segoe UI",system-ui,sans-serif;background:var(--tint)}
+.choices .here{color:var(--mut)}
+.readhead{margin-top:2.5rem}
+.choices a:hover{border-color:var(--head);background:var(--tint)}
 .jump{display:flex;flex-wrap:wrap;gap:.35rem;align-items:center;font-family:Calibri,"Segoe UI",system-ui,sans-serif;font-size:.9rem;margin:1rem 0}
 .jump span{color:var(--mut);margin-right:.25rem}
 .jump a{min-width:2rem;text-align:center;border:1px solid var(--rule);border-radius:6px;text-decoration:none;padding:.15rem 0}
 .jump a[aria-current]{background:var(--head);border-color:var(--head);color:var(--bg)}
 .choices{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:1rem 0 2rem}
 .choices a{display:flex;gap:.9rem;align-items:flex-start;border:1px solid var(--rule);border-top:4px solid var(--head);border-radius:10px;padding:1.1rem 1.2rem;text-decoration:none;color:var(--fg);font-family:Calibri,"Segoe UI",system-ui,sans-serif;transition:box-shadow .15s,transform .15s}
+.choices .cur{display:flex;gap:.9rem;align-items:flex-start;border:1px solid var(--rule);border-top:4px solid var(--acc);border-radius:10px;padding:1.1rem 1.2rem;font-family:Calibri,"Segoe UI",system-ui,sans-serif;background:var(--tint)}
+.choices .here{color:var(--mut)}
+.readhead{margin-top:2.5rem}
 .choices a:hover{box-shadow:0 4px 14px rgba(0,0,0,.12);transform:translateY(-2px)}
 .choices .ico{flex:none;width:2.6rem;height:2.6rem;border-radius:50%;background:var(--tint);display:grid;place-items:center}
 .choices svg{width:1.4rem;height:1.4rem;fill:none;stroke:var(--head);stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round}
