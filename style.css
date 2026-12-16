@@ -1,0 +1,20 @@
+:root{--bg:#fdfcf9;--fg:#222;--mut:#6b6b6b;--head:#1f3355;--acc:#8c2f39;--rule:#ddd}
+@media (prefers-color-scheme:dark){:root{--bg:#15171c;--fg:#ddd;--mut:#9a9a9a;--head:#a9c1e8;--acc:#e08a93;--rule:#333}}
+body{margin:0;background:var(--bg);color:var(--fg);font:1.05rem/1.55 Cambria,Georgia,serif}
+header,main,footer{max-width:46rem;margin:0 auto;padding:1rem 1.25rem}
+header{border-bottom:1px solid var(--rule)}
+a{color:var(--head)}
+header a{text-decoration:none;font-weight:bold}
+h1,h2,h3,header,nav,.kicker,.line b{font-family:Calibri,"Segoe UI",system-ui,sans-serif}
+h1,h2,h3,.line b{color:var(--head)}
+h1{border-bottom:2px solid var(--acc);padding-bottom:.2rem}
+.kicker{color:var(--acc);margin-bottom:0}
+.sub{font-size:1.3rem;color:var(--acc)}
+.summary{border-left:4px solid var(--acc);padding-left:.75rem;color:var(--mut);font-style:italic}
+.passage{font-style:italic;margin:1.5rem 1.5rem}
+.scene{font-size:.8rem;font-weight:normal;color:var(--mut);border-top:1px solid var(--rule);padding-top:.4rem;margin-top:2rem}
+.line{display:grid;grid-template-columns:7rem 1fr;gap:.75rem;margin:.45rem 0}
+.narr{font-style:italic;color:var(--mut);margin:.45rem 0 .45rem 7.75rem}
+nav{display:flex;justify-content:space-between;margin:1rem 0}
+footer{border-top:1px solid var(--rule);color:var(--mut);font-size:.85rem;margin-top:2rem}
+@media (max-width:34rem){.line{display:block}.line b{display:block}.narr{margin-left:1rem}}
